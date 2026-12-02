@@ -6,9 +6,8 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "npx @11ty/eleventy && npx mlut -i src/assets/style/style.scss",
-    "start": "npx @11ty/eleventy --serve",
-    "mlut": "npx mlut -i src/assets/style/style.scss -w"
+    "build": "npx @11ty/eleventy",
+    "start": "npx @11ty/eleventy --serve"
   },
   "keywords": [],
   "author": "",
@@ -16,7 +15,10 @@
   "devDependencies": {
     "@11ty/eleventy": "3.1.1",
     "@11ty/eleventy-plugin-ejs": "1.0.0",
-    "mlut": "7.1.1",
-    "sass-embedded": "1.89.2"
+    "@mlut/plugins": "1.1.0",
+    "autoprefixer": "10.7.1",
+    "csso": "5.0.5",
+    "postcss": "8.5.34",
+    "sass-embedded": "1.97.1"
   }
 }

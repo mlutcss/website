@@ -1,9 +1,14 @@
 import ejsPlugin from '@11ty/eleventy-plugin-ejs';
+import { eleventy } from '@mlut/plugins';
 
 export default function(config){
   config.addPlugin(ejsPlugin, {
 		_with: false,
 		localsName: 'it'
+	});
+
+	config.addPlugin(eleventy, {
+		input: 'src/assets/style/style.scss',
 	});
 
 	config.addCollection('art-api', (collectionApi) => {
