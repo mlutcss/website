@@ -1,7 +1,8 @@
-@use 'mlut' with (
+@use '@mlut/core' with (
 	$jit: (
 		'output': 'dist/assets/style/style.min.css',
-		'content': ['src/**/*.ejs','src/**/*.json','src/assets/script/**/*.js'],
+		'content': ['src/_data/**/*', 'src/assets/script/**/*'],
+		'autoprefixer': true,
 		'minify': true
 	),
 );
