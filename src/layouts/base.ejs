@@ -6,7 +6,7 @@ if (it.area === "main"){
 const baseUrl = 'https://mlut.style';
 let ogTitle = it.title || 'mlut - make CSS exciting again!';
 let ogDescription = it.description || 'Tailwind CSS alternative for custom websites and creative coding';
-let ogImage = it.image || '/assets/img/preview.png';
+let ogImage = it.image || '/assets/img/OpengraphBase.jpg';
 let ogType = it.type || 'website';
 let ogUrl = it.url || '/';
 
@@ -44,7 +44,7 @@ const absUrl   = new URL(ogUrl, baseUrl).href;
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-	<title><%= ogTitle %></title>
+	<title>mlut | <%= ogTitle %></title>
 </head>
 <body class="D-f Fld-c Jc-sb Fnf-Inter Bgc-$core950">
 	<%- include('../_includes/header/header.ejs',{
