@@ -4,9 +4,9 @@ if (it.area === "main"){
 	cssHeaderLogoVisibility = "Vs-h O0"
 }
 const baseUrl = 'https://mlut.style';
-let ogTitle = it.title || 'mlut - make CSS exciting again!';
+let ogTitle = it.bareTitle ? 'mlut - make CSS exciting again!' : 'mlut | ' + it.title;
 let ogDescription = it.description || 'Tailwind CSS alternative for custom websites and creative coding';
-let ogImage = it.image || '/assets/img/OpengraphBase.jpg';
+let ogImage = it.image || '/assets/img/open-graph-base.jpg';
 let ogType = it.type || 'website';
 let ogUrl = it.url || '/';
 
@@ -44,7 +44,7 @@ const absUrl   = new URL(ogUrl, baseUrl).href;
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-	<title>mlut | <%= ogTitle %></title>
+	<title><%= ogTitle %></title>
 </head>
 <body class="D-f Fld-c Jc-sb Fnf-Inter Bgc-$core950">
 	<%- include('../_includes/header/header.ejs',{
